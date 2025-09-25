@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Producto extends Model
+{
+    protected $table = 'productos'; // Nombre de la tabla
+
+    protected $primaryKey = 'id'; // Clave primaria
+
+    protected $fillable = [
+        'nombre',
+        'precio',
+        'stock',
+        'created_at',
+        'updated_at'
+    ];
+}
